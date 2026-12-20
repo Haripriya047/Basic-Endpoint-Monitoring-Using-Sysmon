@@ -64,3 +64,18 @@ References
 ---
 
 Project Focus: Endpoint Security Monitoring | Windows Event Log Analysis | SOC Fundamentals
+Project Documentation
+
+Explore the supporting documentation and command references:
+
+- "Project Overview" (documentation/project-overview.md)
+- "Sysmon Event ID Reference" (documentation/sysmon-event-reference.md)
+- "Monitoring Commands" (commands/monitoring-commands.md)
+
+Skills Demonstrated
+
+- Windows Endpoint Monitoring
+- Sysmon Event Log Analysis
+- PowerShell Fundamentals
+- Windows Security Monitoring
+- Basic SOC Investigation
