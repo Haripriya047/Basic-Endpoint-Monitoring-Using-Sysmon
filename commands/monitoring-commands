@@ -1,0 +1,56 @@
+Sysmon Monitoring Commands
+
+1. Install Sysmon
+
+Run Command Prompt as Administrator.
+
+Sysmon64.exe -accepteula -i
+
+This installs Sysmon with its default configuration.
+
+2. Verify Sysmon Service
+
+sc query Sysmon64
+
+3. View Sysmon Logs
+
+Open Event Viewer and navigate to:
+
+Applications and Services Logs → Microsoft → Windows → Sysmon → Operational
+
+4. Query Process Creation Events
+
+Get-WinEvent -FilterHashtable @{
+    LogName = 'Microsoft-Windows-Sysmon/Operational'
+    Id = 1
+} -MaxEvents 10
+
+5. Query Network Connection Events
+
+Get-WinEvent -FilterHashtable @{
+    LogName = 'Microsoft-Windows-Sysmon/Operational'
+    Id = 3
+} -MaxEvents 10
+
+6. Query DNS Events
+
+Get-WinEvent -FilterHashtable @{
+    LogName = 'Microsoft-Windows-Sysmon/Operational'
+    Id = 22
+} -MaxEvents 10
+
+7. Query Registry Modification Events
+
+Get-WinEvent -FilterHashtable @{
+    LogName = 'Microsoft-Windows-Sysmon/Operational'
+    Id = 13
+} -MaxEvents 10
+
+8. Query File Creation Events
+
+Get-WinEvent -FilterHashtable @{
+    LogName = 'Microsoft-Windows-Sysmon/Operational'
+    Id = 11
+} -MaxEvents 10
+
+Note: These are reference commands for querying Sysmon events. Event availability depends on the Sysmon configuration and recorded activity.
